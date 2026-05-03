@@ -1,0 +1,29 @@
+# --- 数据缓存（不公开）---
+cache/
+*.csv
+*.parquet
+*.json
+reports/
+
+# --- API 密钥配置（含 LLM_API_KEY, SMTP_PASS）---
+config.py
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# --- 开发环境 ---
+.venv/
+venv/
+.vscode/
+.idea/
+
+# --- 操作系统 ---
+.DS_Store
+Thumbs.db
+
+# --- 回测结果（可能含交易记录）---
+*.png
